@@ -1,0 +1,14 @@
+[project]
+name = "deep-learning"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+dependencies = [
+    "tensorflow[and-cuda]",
+    "matplotlib",
+    "numpy",
+    "ipykernel",
+    "scipy>=1.15.3",
+    "opencv-python",
+    "scikit-learn"
+]
